@@ -1,0 +1,30 @@
+# Local Android SDK, Gradle caches and editor settings
+/.tools/
+.gradle/
+.kotlin/
+.idea/
+*.iml
+local.properties
+.externalNativeBuild/
+.cxx/
+captures/
+
+# Generated builds and release downloads
+build/
+/dist/
+*.apk
+*.aab
+*.apks
+*.log
+
+# Signing keys and local configuration
+*.keystore
+*.jks
+*.p12
+*.pem
+key.properties
+keystore.properties
+signing.properties
+.env
+.env.*
+.DS_Store
