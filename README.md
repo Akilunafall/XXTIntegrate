@@ -1,5 +1,5 @@
 # XXTIntegrate
-
+# 正式版还未完成
 Android 学习通任务整理工具。使用 Kotlin、Jetpack Compose 和系统 WebView，在本机按课程整理本人账号的作业与考试。
 
 ## 0.2.2 测试版
